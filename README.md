@@ -48,6 +48,19 @@
 | <img src="https://lucacoxta.github.io/assets/projetos/him.jpg" width="220" alt="HIM! Sneakers"> | **[HIM!® Sneakers](https://github.com/lucacoxta/him-sneakers)**<br>[ver ao vivo](https://lucacoxta.github.io/him-sneakers/) | Vitrine de sneakers inspirada na cultura urbana, com catálogo e página de produto. |
 | <img src="https://lucacoxta.github.io/assets/projetos/linkin-park.jpg" width="220" alt="Tributo ao Linkin Park"> | **[Tributo ao Linkin Park](https://github.com/lucacoxta/tributo-linkin-park)**<br>[ver ao vivo](https://lucacoxta.github.io/tributo-linkin-park/) | Landing page sobre a trajetória da banda e homenagem a Chester Bennington. |
 
+### Outros projetos
+
+| Projeto | Tipo | Tecnologias |
+|---|---|---|
+| [furia-esports-lookbook](https://github.com/lucacoxta/furia-esports-lookbook) | Lookbook do uniforme da Fúria E-Sports | HTML, CSS, JavaScript |
+| [portal-do-rock](https://github.com/lucacoxta/portal-do-rock) | Página com links para as maiores bandas de rock | HTML, CSS |
+| [porsche-911](https://github.com/lucacoxta/porsche-911) | Página sobre o Porsche 911 | HTML, CSS |
+| [app-planetas](https://github.com/lucacoxta/app-planetas) | App de cadastro de planetas (CRUD) | Flutter, Dart, SQLite |
+| [app-jogo-da-velha](https://github.com/lucacoxta/app-jogo-da-velha) | Jogo da velha contra amigo ou computador | Flutter, Dart |
+| [app-calculadora-avancada](https://github.com/lucacoxta/app-calculadora-avancada) | Calculadora científica | Flutter, Dart |
+| [exemplos-interativos-js](https://github.com/lucacoxta/exemplos-interativos-js) | Média, formulário e lista dinâmica | HTML, CSS, JavaScript |
+| [talento-tech-apps-web](https://github.com/lucacoxta/talento-tech-apps-web) | Apps do Talento Tech publicados na web | Flutter Web |
+
 ### Certificações
 
 - **AI for App Building**, Google / Coursera (2026)
