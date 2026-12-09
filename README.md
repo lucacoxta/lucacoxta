@@ -1,0 +1,58 @@
+<h1 align="center">Oi, eu sou o Lucas 👋</h1>
+
+<p align="center">
+  Estudante de <b>Engenharia de Software na UTFPR</b> · Front-end · Flutter · Cornélio Procópio, PR
+</p>
+
+<p align="center">
+  <a href="https://lucacoxta.github.io"><img src="https://img.shields.io/badge/Portfólio-7ed957?style=for-the-badge&logo=googlechrome&logoColor=0b1606" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/lucasdacostaferreira/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:lucasdacostaferreira2@hotmail.com"><img src="https://img.shields.io/badge/E--mail-1b201d?style=for-the-badge&logo=maildotru&logoColor=7ed957" alt="E-mail"></a>
+  <a href="https://instagram.com/coxta.luca"><img src="https://img.shields.io/badge/Instagram-1b201d?style=for-the-badge&logo=instagram&logoColor=7ed957" alt="Instagram"></a>
+</p>
+
+---
+
+### Sobre mim
+
+- 🎓 Curso **Engenharia de Software** na UTFPR (Cornélio Procópio) desde 2022.
+- 💻 Concluí a **formação em TIC do Talento Tech-PR / UEPG** (960 horas, conceito final 9,25).
+- 🎨 Sou **diretor de marketing da Atlética Fúria XV de Março**, onde junto design, comunicação e código.
+- 🧪 Gosto de entregar com cuidado: versionamento com Git, testes automatizados e CI/CD.
+- 🎧 Trilha sonora favorita para programar: rock, com Linkin Park no topo da lista.
+
+### Tecnologias
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma">
+  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white" alt="Photoshop">
+</p>
+
+### Projetos em destaque
+
+| | Projeto | O que é |
+|---|---|---|
+| <img src="https://lucacoxta.github.io/assets/projetos/campus-connect.jpg" width="220" alt="Campus Connect"> | **[Campus Connect](https://github.com/lucacoxta/campus-connect)**<br>[ver ao vivo](https://lucacoxta.github.io/campus-connect/) | Eventos acadêmicos do campus com reserva de vagas, 11 testes automatizados e pipeline CI/CD no GitHub Actions. |
+| <img src="https://lucacoxta.github.io/assets/projetos/furia.jpg" width="220" alt="Atlética Fúria XV de Março"> | **[Atlética Fúria XV de Março](https://github.com/lucacoxta/Site---f-ria)**<br>[ver ao vivo](https://lucacoxta.github.io/Site---f-ria/) | Site institucional da atlética da UTFPR-CP, com 7 páginas, banner em vídeo e animações em JavaScript. |
+| <img src="https://lucacoxta.github.io/assets/projetos/him.jpg" width="220" alt="HIM! Sneakers"> | **[HIM!® Sneakers](https://github.com/lucacoxta/ProjetoSiteFrontEnd)**<br>[ver ao vivo](https://lucacoxta.github.io/ProjetoSiteFrontEnd/) | Vitrine de sneakers inspirada na cultura urbana, com catálogo e página de produto. |
+| <img src="https://lucacoxta.github.io/assets/projetos/linkin-park.jpg" width="220" alt="Tributo ao Linkin Park"> | **[Tributo ao Linkin Park](https://github.com/lucacoxta/Tributo-a-banda-Linkin-Parkk)**<br>[ver ao vivo](https://lucacoxta.github.io/Tributo-a-banda-Linkin-Parkk/) | Landing page sobre a trajetória da banda e homenagem a Chester Bennington. |
+
+### Certificações
+
+- **AI for App Building**, Google / Coursera (2026)
+- **Imersão Arquitetura Web com IA**, Alura (2026)
+- **Formação em TIC, 960h**, Talento Tech-PR / UEPG (2025)
+- **Scrum na Prática**, UTFPR / SECOMP (2024)
+
+<p align="center"><sub>Veja tudo com mais detalhes no meu <a href="https://lucacoxta.github.io">portfólio</a>.</sub></p>
