@@ -56,13 +56,13 @@
 
 | Projeto | Tipo | Tecnologias |
 |---|---|---|
-| [furia-esports-lookbook](https://github.com/lucacoxta/furia-esports-lookbook) | Lookbook do uniforme da Fúria E-Sports | HTML, CSS, JavaScript |
-| [portal-do-rock](https://github.com/lucacoxta/portal-do-rock) | Página com links para as maiores bandas de rock | HTML, CSS |
-| [porsche-911](https://github.com/lucacoxta/porsche-911) | Página sobre o Porsche 911 | HTML, CSS |
+| [furia-esports-lookbook](https://github.com/lucacoxta/furia-esports-lookbook) · [site](https://lucacoxta.github.io/furia-esports-lookbook/) | Lookbook de lançamento do uniforme da Fúria E-Sports | HTML, CSS, JavaScript |
+| [portal-do-rock](https://github.com/lucacoxta/portal-do-rock) · [site](https://lucacoxta.github.io/portal-do-rock/) | Cards das lendas do rock com busca e filtro por década | HTML, CSS, JavaScript |
+| [porsche-911](https://github.com/lucacoxta/porsche-911) · [site](https://lucacoxta.github.io/porsche-911/) | Página de fã com linha do tempo interativa das gerações | HTML, CSS, JavaScript |
+| [exemplos-interativos-js](https://github.com/lucacoxta/exemplos-interativos-js) · [site](https://lucacoxta.github.io/exemplos-interativos-js/) | Laboratório JS: média escolar, formulário que gera TXT e lista dinâmica | HTML, CSS, JavaScript |
 | [app-planetas](https://github.com/lucacoxta/app-planetas) | App de cadastro de planetas (CRUD) | Flutter, Dart, SQLite |
 | [app-jogo-da-velha](https://github.com/lucacoxta/app-jogo-da-velha) | Jogo da velha contra amigo ou computador | Flutter, Dart |
 | [app-calculadora-avancada](https://github.com/lucacoxta/app-calculadora-avancada) | Calculadora científica | Flutter, Dart |
-| [exemplos-interativos-js](https://github.com/lucacoxta/exemplos-interativos-js) | Média, formulário e lista dinâmica | HTML, CSS, JavaScript |
 | [talento-tech-apps-web](https://github.com/lucacoxta/talento-tech-apps-web) | Apps do Talento Tech publicados na web | Flutter Web |
 
 ### Certificações
