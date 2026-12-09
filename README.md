@@ -17,7 +17,7 @@
 
 - 🎓 Curso **Engenharia de Software** na UTFPR (Cornélio Procópio) desde 2022.
 - 💻 Concluí a **formação em TIC do Talento Tech-PR / UEPG** (960 horas, conceito final 9,25).
-- 🎨 Sou **diretor de marketing da Atlética Fúria XV de Março**, onde junto design, comunicação e código.
+- 🎨 Fui **diretor de marketing da Atlética Fúria XV de Março** até maio de 2026, onde juntei design, comunicação e código.
 - 🧪 Gosto de entregar com cuidado: versionamento com Git, testes automatizados e CI/CD.
 - 🎧 Trilha sonora favorita para programar: rock, com Linkin Park no topo da lista.
 
