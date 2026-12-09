@@ -44,9 +44,9 @@
 | | Projeto | O que é |
 |---|---|---|
 | <img src="https://lucacoxta.github.io/assets/projetos/campus-connect.jpg" width="220" alt="Campus Connect"> | **[Campus Connect](https://github.com/lucacoxta/campus-connect)**<br>[ver ao vivo](https://lucacoxta.github.io/campus-connect/) | Eventos acadêmicos do campus com reserva de vagas, 11 testes automatizados e pipeline CI/CD no GitHub Actions. |
-| <img src="https://lucacoxta.github.io/assets/projetos/furia.jpg" width="220" alt="Atlética Fúria XV de Março"> | **[Atlética Fúria XV de Março](https://github.com/lucacoxta/Site---f-ria)**<br>[ver ao vivo](https://lucacoxta.github.io/Site---f-ria/) | Site institucional da atlética da UTFPR-CP, com 7 páginas, banner em vídeo e animações em JavaScript. |
-| <img src="https://lucacoxta.github.io/assets/projetos/him.jpg" width="220" alt="HIM! Sneakers"> | **[HIM!® Sneakers](https://github.com/lucacoxta/ProjetoSiteFrontEnd)**<br>[ver ao vivo](https://lucacoxta.github.io/ProjetoSiteFrontEnd/) | Vitrine de sneakers inspirada na cultura urbana, com catálogo e página de produto. |
-| <img src="https://lucacoxta.github.io/assets/projetos/linkin-park.jpg" width="220" alt="Tributo ao Linkin Park"> | **[Tributo ao Linkin Park](https://github.com/lucacoxta/Tributo-a-banda-Linkin-Parkk)**<br>[ver ao vivo](https://lucacoxta.github.io/Tributo-a-banda-Linkin-Parkk/) | Landing page sobre a trajetória da banda e homenagem a Chester Bennington. |
+| <img src="https://lucacoxta.github.io/assets/projetos/furia.jpg" width="220" alt="Atlética Fúria XV de Março"> | **[Atlética Fúria XV de Março](https://github.com/lucacoxta/site-atletica-furia)**<br>[ver ao vivo](https://lucacoxta.github.io/site-atletica-furia/) | Site institucional da atlética da UTFPR-CP, com 7 páginas, banner em vídeo e animações em JavaScript. |
+| <img src="https://lucacoxta.github.io/assets/projetos/him.jpg" width="220" alt="HIM! Sneakers"> | **[HIM!® Sneakers](https://github.com/lucacoxta/him-sneakers)**<br>[ver ao vivo](https://lucacoxta.github.io/him-sneakers/) | Vitrine de sneakers inspirada na cultura urbana, com catálogo e página de produto. |
+| <img src="https://lucacoxta.github.io/assets/projetos/linkin-park.jpg" width="220" alt="Tributo ao Linkin Park"> | **[Tributo ao Linkin Park](https://github.com/lucacoxta/tributo-linkin-park)**<br>[ver ao vivo](https://lucacoxta.github.io/tributo-linkin-park/) | Landing page sobre a trajetória da banda e homenagem a Chester Bennington. |
 
 ### Certificações
 
